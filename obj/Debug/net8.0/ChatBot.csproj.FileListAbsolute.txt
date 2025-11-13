@@ -1,0 +1,70 @@
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\appsettings.Development.json
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\appsettings.json
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.staticwebassets.endpoints.json
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.exe
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.deps.json
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.runtimeconfig.json
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.dll
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\ChatBot.pdb
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Proyectos C#\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.AssemblyReference.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.AssemblyInfoInputs.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.AssemblyInfo.cs
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.CoreCompileInputs.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.MvcApplicationPartsAssemblyInfo.cs
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.MvcApplicationPartsAssemblyInfo.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\scopedcss\bundle\ChatBot.styles.css
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.development.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.Up2Date
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.dll
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\refint\ChatBot.dll
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.pdb
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ChatBot.genruntimeconfig.cache
+D:\Proyectos C#\Chat\ChatBot\obj\Debug\net8.0\ref\ChatBot.dll
+E:\Chat\ChatBot\bin\Debug\net8.0\appsettings.Development.json
+E:\Chat\ChatBot\bin\Debug\net8.0\appsettings.json
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.staticwebassets.endpoints.json
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.exe
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.deps.json
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.runtimeconfig.json
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.dll
+E:\Chat\ChatBot\bin\Debug\net8.0\ChatBot.pdb
+E:\Chat\ChatBot\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Chat\ChatBot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.AssemblyReference.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.GeneratedMSBuildEditorConfig.editorconfig
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.AssemblyInfoInputs.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.AssemblyInfo.cs
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.CoreCompileInputs.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.MvcApplicationPartsAssemblyInfo.cs
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.MvcApplicationPartsAssemblyInfo.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Chat\ChatBot\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Chat\ChatBot\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Chat\ChatBot\obj\Debug\net8.0\scopedcss\bundle\ChatBot.styles.css
+E:\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.json
+E:\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.development.json
+E:\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Chat\ChatBot\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.csproj.Up2Date
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.dll
+E:\Chat\ChatBot\obj\Debug\net8.0\refint\ChatBot.dll
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.pdb
+E:\Chat\ChatBot\obj\Debug\net8.0\ChatBot.genruntimeconfig.cache
+E:\Chat\ChatBot\obj\Debug\net8.0\ref\ChatBot.dll
